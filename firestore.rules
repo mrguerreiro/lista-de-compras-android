@@ -1,0 +1,20 @@
+rules_version = '2';
+
+// Regras de exemplo para o app "Lista de Compras".
+//
+// ATENÇÃO: estas regras deixam a leitura/escrita ABERTAS por 1 ano.
+// É o suficiente para uso pessoal/família enquanto você testa. Para algo
+// público de verdade, adicione autenticação (Firebase Auth) e restrinja.
+//
+// Cole este conteúdo em: Firebase Console > Firestore Database > Regras.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /shopping_lists/{listId} {
+      allow read, write: if request.time < timestamp.date(2027, 12, 31);
+
+      match /items/{itemId} {
+        allow read, write: if request.time < timestamp.date(2027, 12, 31);
+      }
+    }
+  }
+}

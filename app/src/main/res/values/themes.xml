@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ListaCompras" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#5B6EA5</item>
+        <item name="android:navigationBarColor">#5B6EA5</item>
+        <item name="android:windowBackground">#5B6EA5</item>
+    </style>
+</resources>

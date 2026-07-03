@@ -1,0 +1,28 @@
+{
+  "//": "MODELO. Este arquivo é apenas um exemplo. NÃO use este arquivo direto.",
+  "//2": "Baixe o SEU google-services.json real no console do Firebase e salve",
+  "//3": "como app/google-services.json (sem o .template). Veja o README.md.",
+  "project_info": {
+    "project_number": "COLOQUE_O_PROJECT_NUMBER",
+    "project_id": "COLOQUE_O_PROJECT_ID",
+    "storage_bucket": "COLOQUE_O_PROJECT_ID.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "COLOQUE_O_APP_ID",
+        "android_client_info": {
+          "package_name": "com.wilboor.listacompras"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        { "current_key": "COLOQUE_A_API_KEY" }
+      ],
+      "services": {
+        "appinvite_service": { "other_platform_oauth_client": [] }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
