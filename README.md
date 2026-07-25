@@ -70,17 +70,14 @@ O mesmo mecanismo atende dois cenários:
 
 ## 📱 Telas
 
-| Tela inicial | Itens da lista |
-| :---: | :---: |
-| Nome, criação de listas e **Listas Ativas** | Adicionar itens, marcar e ver quem adicionou |
+| Tela inicial | Lista de casa | Lista da empresa |
+| :---: | :---: | :---: |
+| <img src="docs/home.png" width="240" alt="Tela inicial com as listas ativas" /> | <img src="docs/casa.png" width="240" alt="Itens da lista Mercado da Semana" /> | <img src="docs/empresa.png" width="240" alt="Itens da lista Material de Escritório" /> |
 
-<!-- Dica: coloque prints em docs/ e troque as descrições acima por imagens:
-     ![Tela inicial](docs/home.png) -->
-
-- **Tela inicial:** campo _Seu nome_, criação de novas listas e a lista das
+- **Tela inicial:** campo _Seu nome_, criação de novas listas e as
   **Listas Ativas** (compartilhadas na nuvem).
 - **Tela da lista:** adicionar item + quantidade, marcar como comprado, remover,
-  e ver quem adicionou cada coisa.
+  e ver quem adicionou cada coisa. Os itens já comprados aparecem riscados.
 
 ## 🧩 Como funciona (arquitetura)
 
@@ -130,6 +127,16 @@ shopping_lists (coleção)
 > Pré-requisitos: **Android Studio** (Ladybug+), um **celular** com depuração USB
 > ou um **emulador com Google Play**, e uma conta **Firebase** (grátis).
 
+> [!NOTE]
+> **Projeto Firebase em uso pelo autor:** `lista-de-compras-52d3d`, com o Firestore
+> em `southamerica-east1`. O `app/google-services.json` correspondente **não é
+> versionado** (está no `.gitignore`, porque contém as chaves do projeto).
+>
+> Ou seja: se você clonou este repositório, **o app não compila até você seguir os
+> passos abaixo** e gerar o seu próprio `google-services.json`. Cada instalação
+> aponta para um projeto Firebase próprio — as listas só são compartilhadas entre
+> aparelhos que usam o **mesmo** projeto.
+
 ### 1. Criar o projeto no Firebase
 1. Acesse o [Firebase Console](https://console.firebase.google.com) → **Adicionar projeto**.
 2. Dê um nome e conclua (pode desligar o Analytics).
@@ -147,6 +154,13 @@ shopping_lists (coleção)
 1. **Build → Firestore Database → Criar banco de dados** (escolha uma região, ex.: `southamerica-east1`).
 2. Comece em **modo de teste**, ou cole as regras de [`firestore.rules`](firestore.rules)
    em **Firestore → Regras** e publique.
+
+Se preferir a linha de comando, o repositório já traz `firebase.json` e `.firebaserc`.
+Ajuste o ID do projeto no `.firebaserc` e publique as regras com:
+
+```bash
+firebase deploy --only firestore:rules
+```
 
 ### 4. Compilar
 1. **File → Open** e selecione a pasta do projeto.
