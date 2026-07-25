@@ -7,6 +7,8 @@
 Um celular cria a lista, os outros abrem a mesma lista e adicionam o que precisam —
 tudo sincroniza sozinho pela nuvem.
 
+Serve tanto para **uso doméstico** quanto para **uso em empresas**.
+
 <br/>
 
 ![Platform](https://img.shields.io/badge/Platform-Android%207%2B-3DDC84?logo=android&logoColor=white)
@@ -43,6 +45,16 @@ Aqui, **uma pessoa cria a lista** e todas as outras — em celulares diferentes 
 abrem a mesma lista e vão adicionando itens. O resultado é **uma única lista
 com tudo o que cada um precisa**, atualizada em tempo real graças ao
 Firebase Firestore.
+
+O mesmo mecanismo atende dois cenários:
+
+- **Em casa** — a família monta junta a lista do mercado. Cada um adiciona o que
+  está faltando de onde estiver, e quem for ao supermercado leva tudo numa lista só.
+- **Na empresa** — equipes montam listas compartilhadas de compras: material de
+  escritório, insumos, itens de copa, reposição de estoque. Cada setor adiciona o
+  que precisa, o responsável pela compra enxerga a lista consolidada em tempo real
+  e vai marcando o que já foi comprado. Como cada item mostra **quem pediu**, fica
+  fácil tirar dúvida sobre qualquer pedido.
 
 ## 🚀 Funcionalidades
 
