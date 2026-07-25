@@ -3,7 +3,7 @@
 /local.properties
 /.idea/
 .DS_Store
-/build
+build/
 /captures
 .externalNativeBuild
 .cxx
@@ -11,3 +11,7 @@ local.properties
 
 # Contém chaves do seu projeto Firebase — não versione publicamente.
 app/google-services.json
+
+# Logs e cache do Firebase CLI
+firebase-debug.log
+.firebase/
